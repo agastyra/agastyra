@@ -5,7 +5,7 @@
 
 - ✨ The place where I store my learning results.
 
-- 🌱 I’am currently learning **Typescript**. And also, I'am going to learn **Express JS**.
+- 🌱 I’am currently learning about **Docker**.
 
 - 💬 Ask me about **PHP** and **JavaScript**.
 
